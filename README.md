@@ -45,8 +45,8 @@ Connect with `nc localhost 7379` and type commands:
 
 ```
 PING                      → +PONG
-SET name qualcomm         → +OK
-GET name                  → $qualcomm
+SET name sriram         → +OK
+GET name                  → $sriram
 SET token abc123 EX 30    → +OK   (expires in 30s)
 EXISTS name               → :1
 DEL name                  → :1
