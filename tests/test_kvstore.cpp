@@ -115,7 +115,7 @@ void test_concurrent_read_write() {
 
 // ── main ─────────────────────────────────────────────────────────────────────
 int main() {
-    std::cout << "\n=== KVStore Unit Tests ===\n\n";
+    std::cout << "\n===== KVStore Unit Tests =====\n\n";
     test_set_get();
     test_get_missing();
     test_del();
